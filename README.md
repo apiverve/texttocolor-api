@@ -1,6 +1,6 @@
 # [Text to Color API](https://apiverve.com/marketplace/texttocolor?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Text to Color converts natural language color names into hexadecimal color codes. Send descriptive color phrases to receive matching hex values and channel counts, with paid plans adding RGB, HSL, and CMYK formats.
+Text to Color converts color names and descriptive color text into hexadecimal color codes. CSS names, hex/rgb()/hsl() values and about 900 everyday color names such as burgundy, charcoal or navy blue resolve to their real color; other text is hashed to a stable color. Paid plans add RGB, HSL, and CMYK formats.
 
 The Text to Color API provides a simple, reliable way to integrate text to color functionality into your applications. Built for developers who need production-ready text to color capabilities without the complexity of building from scratch.
 
