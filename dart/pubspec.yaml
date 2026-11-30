@@ -1,0 +1,16 @@
+name: apiverve_texttocolor
+description: "Text to Color converts color names and descriptive color text into hexadecimal color codes. CSS names, hex/rgb()/hsl() values and about 900 everyday color names such as burgundy, charcoal or navy blue resolve to their real color; other text is hashed to a stable color. Paid plans add RGB, HSL, and CMYK formats."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/texttocolor?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/texttocolor-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
