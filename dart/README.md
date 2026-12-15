@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_texttocolor: ^1.2.7
+  apiverve_texttocolor: ^1.2.8
 ```
 
 Then run:
@@ -53,11 +53,12 @@ void main() async {
   "error": null,
   "data": {
     "color": "turquoise",
-    "hex": "#66c8b8",
-    "rgb": "102, 200, 184",
-    "hsl": "170, 47, 59",
-    "cmyk": "49, 0, 8, 22",
+    "hex": "#40e0d0",
+    "rgb": "64, 224, 208",
+    "hsl": "174, 72, 56",
+    "cmyk": "71, 0, 7, 12",
     "ansi16": 96,
+    "matchType": "keyword",
     "channels": {
       "rgbChannels": 3,
       "cmykChannels": 4,

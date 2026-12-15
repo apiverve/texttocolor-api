@@ -62,6 +62,7 @@ class TexttocolorData {
   String? hsl;
   String? cmyk;
   num? ansi16;
+  String? matchType;
   TexttocolorDataChannels? channels;
 
   TexttocolorData({
@@ -71,6 +72,7 @@ class TexttocolorData {
     this.hsl,
     this.cmyk,
     this.ansi16,
+    this.matchType,
     this.channels,
   });
 
@@ -81,6 +83,7 @@ class TexttocolorData {
       hsl: json['hsl'],
       cmyk: json['cmyk'],
       ansi16: json['ansi16'],
+      matchType: json['matchType'],
       channels: json['channels'] != null ? TexttocolorDataChannels.fromJson(json['channels']) : null,
     );
 }
