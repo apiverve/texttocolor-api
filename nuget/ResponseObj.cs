@@ -50,6 +50,9 @@ namespace APIVerve.API.TexttoColor
         [JsonProperty("ansi16")]
         public long? Ansi16 { get; set; }
 
+        [JsonProperty("matchType")]
+        public string MatchType { get; set; }
+
         [JsonProperty("channels")]
         public Channels Channels { get; set; }
     }
