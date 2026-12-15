@@ -25,13 +25,14 @@ declare module '@apiverve/texttocolor' {
 
 
   interface TexttoColorData {
-      color:    null | string;
-      hex:      null | string;
-      rgb:      null | string;
-      hsl:      null | string;
-      cmyk:     null | string;
-      ansi16:   number | null;
-      channels: Channels;
+      color:     null | string;
+      hex:       null | string;
+      rgb:       null | string;
+      hsl:       null | string;
+      cmyk:      null | string;
+      ansi16:    number | null;
+      matchType: null | string;
+      channels:  Channels;
   }
   
   interface Channels {
